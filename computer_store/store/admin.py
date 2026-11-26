@@ -34,6 +34,10 @@ class SpecificatieTehnicaInline(admin.TabularInline):
     extra = 1
 
 
+
+
+
+
 @admin.register(Produs)
 class ProdusAdmin(admin.ModelAdmin):
     list_display = ["nume", "categorie_colorata", "brand", "tara_brand", "pret", "stoc", "stare"]

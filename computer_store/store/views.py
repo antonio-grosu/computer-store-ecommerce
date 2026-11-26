@@ -50,7 +50,7 @@ class Accesare:
     def lista_parametri(self):
         # parametri maps each name to a list of values, since a name can repeat (?iduri=1&iduri=2)
         return [
-            (nume, valoare or None)
+            (nume, valoare) 
             for nume, valori in self.parametri.items()
             for valoare in valori
         ]
